@@ -1,0 +1,16 @@
+node_modules/
+output/
+.env
+.env.*
+!.env.example
+*.log
+*.pdf
+*.docx
+*.xlsx
+*.csv
+credentials.json
+secrets.json
+.clasp.json
+.clasprc.json
+.DS_Store
+Thumbs.db
