@@ -1,0 +1,11 @@
+DEMONSTRATION REPORT
+Reference: {{REQUEST_ID}}
+Subject: {{SUBJECT}}
+Date: {{REFERENCE_DATE}}
+
+ITEMS
+{{ITEMS}}
+
+TOTAL: {{TOTAL}}
+
+Generated using synthetic data. Not for commercial or financial use.
