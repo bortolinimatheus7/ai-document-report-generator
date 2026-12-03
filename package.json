@@ -1,0 +1,1 @@
+{"name":"ai-document-report-generator","version":"1.0.0","private":true,"description":"Synthetic document report portfolio demonstration","scripts":{"demo":"node src/index.js","test":"node --test"},"engines":{"node":">=18"}}
